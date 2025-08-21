@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+nav {
+    background: linear-gradient(to right, #003366, #8B0000, #FFD700, #FFCC00);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    margin-right: 18px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffd700;
+}
+
+h1, h2, h3 {
+    color: #222;
+}
+
+button {
+    background: linear-gradient(135deg, #003366, #8B0000, #FFD700);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.03);
+}
+
+input, textarea {
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    border-color: #FFD700;
+    outline: none;
+}
+
+.post {
+    border-left: 6px solid #003366;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fefefe;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+    border-radius: 5px;
+}
+
+.badge {
+    background: #FFD700;
+    color: #222;
+    padding: 2px 6px;
+    border-radius: 12px;
+    font-size: 13px;
+    margin-left: 6px;
+}
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 20px;
+    background: white;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.site-title {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: rgb(195, 211, 199);
+}
+
+.nav-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links a:hover {
+    color: rgb(198, 211, 206);
+    text-decoration: underline;
+}
